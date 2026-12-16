@@ -14,7 +14,6 @@
   <a href="https://www.linkedin.com/in/jessy-pango/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jessypango@kodxo.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
   <a href="https://kodxo.com"><img src="https://img.shields.io/badge/KODXO-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" alt="KODXO" /></a>
-  <a href="https://user-badge.committers.top/cameroon_private/jp-sft"><img src="https://user-badge.committers.top/cameroon_private/jp-sft.svg" alt="committers.top rank" height="28" /></a>
 </p>
 
 I build **ERP, SaaS and AI products that run in production** — multi-tenant architectures, Odoo modules, AI agents and document pipelines — mostly with **Python, Odoo and Next.js**.
